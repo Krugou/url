@@ -14,7 +14,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@hookform/resolvers": "^7.0.14",
+    "@hookform/resolvers": "^7.0.15",
     "firebase": "^13.5.0",
     "i18next": "^27.2.12",
     "i18next-browser-languagedetector": "^8.3.1",
